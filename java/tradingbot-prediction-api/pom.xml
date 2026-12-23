@@ -13,8 +13,8 @@
   <properties>
 	<guava.version>18.0</guava.version>
     <jdk.version>1.8</jdk.version>
-    <spring.framework.version>4.1.1.RELEASE</spring.framework.version>
-    <commons.lang.version>3.3.2</commons.lang.version>
+    <spring.framework.version>6.1.20</spring.framework.version>
+    <commons.lang.version>3.18.0</commons.lang.version>
     <mysql.connector.version>5.1.20</mysql.connector.version>
     <jodatime.version>2.5</jodatime.version>
   </properties>
@@ -34,7 +34,7 @@
     <dependency>
       <groupId>junit</groupId>
       <artifactId>junit</artifactId>
-      <version>4.9</version>
+      <version>4.13.1</version>
       <scope>test</scope>
     </dependency>
       	<dependency>
